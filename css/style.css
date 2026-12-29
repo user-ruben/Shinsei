@@ -1,0 +1,57 @@
+:root{--bg:#000;--fg:#fff;--dim:#a6a6a6;--line:5px}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--fg);min-height:100vh;font:600 1.2rem/1.45 "DIN Condensed","Bahnschrift","Barlow Condensed","Roboto Condensed","Arial Narrow",sans-serif;font-stretch:condensed}
+main{max-width:1200px;margin:0 auto;padding:40px clamp(18px,4vw,56px) 80px}
+a{color:inherit;text-decoration:none}
+h1{font-size:2.4rem;margin-bottom:24px}
+h2{font-size:1.6rem;margin:32px 0 12px}
+p{max-width:65ch;margin-bottom:14px}
+.dim{color:var(--dim)}
+header{display:flex;align-items:center;gap:clamp(20px,8vw,200px);margin-bottom:64px}
+.logo img{width:clamp(80px,13vw,160px);display:block}
+nav{flex:1;display:flex;justify-content:space-between;align-items:center;border-block:var(--line) solid;padding:8px 26px;font-size:1.7rem}
+.burger{background:none;border:0;padding:0;cursor:pointer;width:50px;height:40px;display:flex;flex-direction:column;justify-content:space-between}
+.burger i{display:block;height:var(--line);background:var(--fg)}
+.menu{display:flex;flex-direction:column;align-items:flex-end;gap:10px;margin:-48px 0 40px;font-size:1.5rem}
+.home{display:grid;grid-template-columns:1fr 2fr;min-height:560px}
+.news{padding-right:40px;border-right:var(--line) solid}
+.actions{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:60px;padding:40px 0}
+.big{display:block;width:100%;max-width:300px;text-align:center;border:0;border-block:var(--line) solid;padding:40px 12px;font-size:1.8rem}
+.title{display:block;text-align:center;border-block:var(--line) solid;padding:26px;font-size:1.8rem;margin-bottom:40px}
+details{margin-bottom:24px}
+summary{cursor:pointer;list-style:none;display:flex;gap:36px;align-items:center}
+summary::before{content:"";width:40px;height:var(--line);background:var(--fg);flex:none}
+details p{margin:10px 0 0 76px}
+button,.btn{font:inherit;color:var(--fg);background:none;border:0;border-block:3px solid;padding:10px 22px;cursor:pointer;display:inline-block}
+button:hover,.btn:hover,.big:hover{background:var(--fg);color:var(--bg)}
+.burger:hover{background:none}
+:focus-visible{outline:2px dashed var(--fg);outline-offset:4px}
+button:disabled{opacity:.4;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:18px;margin:20px 0;align-items:center}
+.list a,.list>div{display:flex;justify-content:space-between;gap:16px;border-top:3px solid;padding:18px 6px}
+form{max-width:420px;display:flex;flex-direction:column;gap:18px}
+label{display:flex;flex-direction:column;gap:4px}
+input,select{font:inherit;background:var(--bg);color:var(--fg);border:0;border-bottom:3px solid;padding:8px 0}
+label.check{flex-direction:row;gap:12px;align-items:flex-start;max-width:65ch}
+#recbar{position:sticky;top:0;z-index:5;background:var(--fg);color:var(--bg);padding:10px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+#recbar button{color:var(--bg)}
+#recbar button:hover{color:var(--fg);background:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px}
+figure img{width:100%;display:block;border:2px solid;cursor:pointer}
+figcaption{display:flex;justify-content:space-between;gap:8px;font-size:1rem;padding-top:6px}
+figcaption button{padding:0 8px}
+.overlay{position:fixed;inset:0;background:var(--bg);z-index:10;overflow:auto;padding:24px}
+.overlay canvas,.overlay img{max-width:100%;border:2px solid;touch-action:none;cursor:crosshair}
+.error{border-left:var(--line) solid;padding-left:14px;margin:16px 0}
+@media(max-width:700px){
+ header{margin-bottom:36px}nav{font-size:1.25rem;padding:8px}
+ .home{grid-template-columns:1fr}.news{border:0;padding:0;order:2}
+ .actions{align-items:center;padding:0 0 48px;gap:28px}
+}
+@media(max-width:700px){.home{min-height:0}}
+.editor{width:100%;min-height:55vh;background:var(--bg);color:var(--fg);border:0;border-block:var(--line) solid;padding:20px 6px;margin-top:20px;font:400 1.15rem/1.6 system-ui,sans-serif;resize:vertical}
+.hint{border-left:var(--line) solid;padding-left:14px;margin:-32px 0 40px}
+.fields{display:flex;flex-direction:column;gap:22px;max-width:520px;margin:20px 0}
+pre{white-space:pre-wrap;font:400 1rem/1.6 system-ui,sans-serif;border-block:3px solid;padding:16px 0;margin:16px 0}
+input[type=search]{width:100%;max-width:520px;margin-bottom:24px}
