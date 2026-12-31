@@ -55,3 +55,9 @@ figcaption button{padding:0 8px}
 .fields{display:flex;flex-direction:column;gap:22px;max-width:520px;margin:20px 0}
 pre{white-space:pre-wrap;font:400 1rem/1.6 system-ui,sans-serif;border-block:3px solid;padding:16px 0;margin:16px 0}
 input[type=search]{width:100%;max-width:520px;margin-bottom:24px}
+
+button,input,select,textarea{-webkit-appearance:none;appearance:none;border-radius:0}
+input[type=checkbox]{-webkit-appearance:checkbox;appearance:auto}
+select{-webkit-appearance:menulist;appearance:auto}
+.home{min-height:0}
+
