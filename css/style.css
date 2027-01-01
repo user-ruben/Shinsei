@@ -61,3 +61,11 @@ input[type=checkbox]{-webkit-appearance:checkbox;appearance:auto}
 select{-webkit-appearance:menulist;appearance:auto}
 .home{min-height:0}
 
+main{padding-block:clamp(12px,4vh,40px)}
+header{margin-bottom:clamp(20px,6vh,64px)}
+.logo img{width:clamp(70px,min(13vw,18vh),160px)}
+.hint{margin:0 0 clamp(12px,3vh,40px)}
+.actions{padding:0;gap:clamp(16px,5vh,60px);justify-content:flex-start}
+.big{padding-block:clamp(14px,4vh,40px)}
+@media(max-width:700px){.actions{margin-bottom:32px}}
+
